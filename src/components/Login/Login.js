@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import supabase from '../../supabaseClients';
 import '../../Style/Style.css';
 import { Link } from 'react-router-dom';
-import logoHistoryCar from '../../Style/img/image-Photoroom.png';
 import logobranco from '../../Style/img/image-Photoroom - Copia.png'
 
 const Login = () => {
@@ -49,7 +48,7 @@ const Login = () => {
       </div>
       <section className="login-box">
         <div className="logo-container">
-          <Link to='/'><img src={isDark ? logobranco : logoHistoryCar} alt="Logo HistoryCar"  className='logo-L'/></Link>
+          <Link to='/'><img src={isDark ? logobranco : logobranco} alt="Logo HistoryCar"  className='logo-L'/></Link>
         </div>
         <h1>Entrar no HistoryCar</h1>
         <form onSubmit={handleLogin}>

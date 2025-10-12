@@ -14,6 +14,7 @@ import chevroletLogo from '../../Style/img/logo chevrolet.png';
 import nissanLogo from '../../Style/img/logo nissan.png';
 import nissanLogoWhite from '../../Style/img/logo nissan branco.png';
 import fiatLogo from '../../Style/img/logofiat.png';
+import lupaB from '../../Style/img/lupa-B.png';
 
 const Home = () => {
   const [isDark, setIsDark] = useState(false);
@@ -46,7 +47,7 @@ const Home = () => {
 
       <div className="cards-container">
         <div className="card lupa-card" title="Pesquisar">
-          <img src={lupa} alt="Ícone de lupa" className="icon-lupa" />
+          <img src={isDark ? lupaB : lupa} alt="Ícone de lupa" className="icon-lupa" />
         </div>
         <div className="card perfil-card" title="Perfil">
           <Link to="/login">
@@ -66,7 +67,7 @@ const Home = () => {
 
       <div className="carrossel">
         <div className="slides">
-          <div className="slide"><img src={bmwlogo} alt="BMW" /></div>
+          <Link to="/bmw" className="slide">*/<div className="slide"><img src={bmwlogo} alt="BMW" /></div></Link>
           <div className="slide"><img src={vwlogo} alt="VW" /></div>
           <div className="slide"><img src={isDark ? audiLogoWhite : audiLogo} alt="Audi" /></div>
           <div className="slide"><img src={chevroletLogo} alt="Chevrolet" /></div>

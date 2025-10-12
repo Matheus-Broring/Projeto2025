@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import supabase from '../../supabaseClients';
 import '../../Style/Style.css';
 import { Link } from 'react-router-dom';
-import logo from '../../Style/img/image-Photoroom.png';
 import logobranco from '../../Style/img/image-Photoroom - Copia.png'
 
 const Cadastro = () => {
@@ -46,6 +45,7 @@ const Cadastro = () => {
   };
 
   return (
+    <body className='Bcadastro'>
     <main className="login-container">
       <div className="dark-mode-toggle">
         <label className="switch">
@@ -55,7 +55,7 @@ const Cadastro = () => {
       </div>
       <section className="login-box">
         <div className="logo-container">
-          <Link to='/'><img src={isDark ? logobranco : logo} alt="Logo HistoryCar" /></Link>
+          <Link to='/'><img src={isDark ? logobranco : logobranco} alt="Logo HistoryCar" /></Link>
         </div>
         <h1>Cadastre-se no HistoryCar</h1>
         <form onSubmit={handleSubmit}>
@@ -102,6 +102,7 @@ const Cadastro = () => {
         </p>
       </section>
     </main>
+  </body>
   );
 };
 

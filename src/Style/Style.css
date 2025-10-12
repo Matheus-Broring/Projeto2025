@@ -14,6 +14,11 @@ body {
   color: #222;
 }
 
+.Bcadastro{
+  background: #335969;
+background: radial-gradient(circle, rgba(51, 89, 105, 1) 0%, rgba(3, 35, 46, 1) 100%);
+}
+
 .barra {
   background: #999;
   height: 5vh;
@@ -78,7 +83,7 @@ input:checked + .slider:before {
 
 .cards-container {
   display: flex;
-  justify-content: left ;
+  justify-content: left;
   gap: 20px;
   width: 100%;
   margin: 5vh auto 40px;
@@ -90,7 +95,7 @@ input:checked + .slider:before {
 
 .card {
   background-color: #999;
-  border-radius:0% 0% 15% 15%;
+  border-radius: 0% 0% 15% 15%;
   height: 10vh;
   width: 10vh;
   display: flex;
@@ -104,8 +109,8 @@ input:checked + .slider:before {
   background-color: #777;
 }
 
-.icon-lupa{
-    width: 60%;
+.icon-lupa {
+  width: 60%;
   height: 60%;
   display: flex;
   object-fit: contain;
@@ -177,14 +182,26 @@ input:checked + .slider:before {
 }
 
 @keyframes deslizar {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(calc(-1 * (150px * 6 + 1rem * 2 * 6))); }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-1 * (150px * 6 + 1rem * 2 * 6)));
+  }
 }
 
 @media (max-width: 768px) {
-  .slide img { width: 100px; }
-  .des { width: 90%; font-size: 1rem; }
-  .logo { width: 60vw; height: auto; }
+  .slide img {
+    width: 100px;
+  }
+  .des {
+    width: 90%;
+    font-size: 1rem;
+  }
+  .logo {
+    width: 60vw;
+    height: auto;
+  }
   .cards-container {
     max-width: 90vw;
   }
@@ -216,10 +233,10 @@ input:checked + .slider:before {
 }
 
 .login-box {
-  background-color: rgba(0,0,0,0.85);
+  background-color: rgba(0, 0, 0, 0.85);
   padding: 2.5rem;
   border-radius: 15px;
-  box-shadow: 0 6px 25px rgba(0,0,0,0.7);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.7);
   width: 100%;
   max-width: 420px;
   text-align: center;
@@ -317,18 +334,21 @@ button:hover {
   color: #e0e0e0;
 }
 
-.dark-mode .barra  {
+.dark-mode .barra {
   background: #1e1e1e;
 }
+
 .dark-mode .lupa-card {
-  background-color: #1e1e1e;  
+  background-color: #1e1e1e;
 }
 
 .dark-mode .card {
   background-color: #1e1e1e !important;
 }
 
-.dark-mode .des { color: #ddd; }
+.dark-mode .des {
+  color: #ddd;
+}
 
 .dark-mode input[type=email],
 .dark-mode input[type=password],
@@ -362,3 +382,4 @@ button:hover {
 .dark-mode .signup-link a:hover {
   color: #80c0ff;
 }
+
